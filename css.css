@@ -1,0 +1,66 @@
+body {
+    background-color: #F1EBDD;
+    font-family: Arial;
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+nav {
+    background-color: #30213B;
+    padding: 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin: 10px;
+}
+
+#home {
+    background-color: #30213B;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.button {
+    background-color: #B6CE63;
+    color: #30213B;
+    padding: 15px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+#recipes {
+    text-align: center;
+    padding: 40px;
+}
+
+#recipes div {
+    background-color: white;
+    padding: 30px;
+    margin: 25px;
+}
+
+h2 {
+    color: #30213B;
+}
+
+h3 {
+    color: #737B35;
+}
+
+footer {
+    background-color: #30213B;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
